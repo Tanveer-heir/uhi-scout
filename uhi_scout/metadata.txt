@@ -1,0 +1,19 @@
+[general]
+name=UHI Scout
+qgisMinimumVersion=3.16
+qgisMaximumVersion=4.99
+description=IPCC AR6 Urban Heat Risk mapping and ENVI-met domain exporter for the Bakkarwala region, Delhi
+version=2.0.0
+author=Tanveer Singh
+email=your@email.com
+about=Computes Hazard, Exposure, Vulnerability and Mitigation sub-indices using the IPCC AR6
+    risk framework, renders six switchable risk maps with interactive weight sliders, ranks
+    intervention priority sites, and exports ENVI-met-ready domain shapefiles.
+tracker=https://github.com/Tanveer-heir/uhi-scout/issues
+repository=https://github.com/Tanveer-heir/uhi-scout
+tags=urban heat island, IPCC, ENVI-met, microclimate, remote sensing, Delhi, Bakkarwala
+homepage=https://github.com/Tanveer-heir/uhi-scout
+category=Plugins
+icon=icons/icon.png
+experimental=False
+deprecated=False
